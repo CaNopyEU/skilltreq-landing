@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-w49-1",
+    "week": "2026-W49",
+    "weekStart": "2026-11-30",
+    "date": "2026-12-01",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "You can now replace a move in a plan slot without rebuilding the plan.",
+      "sk": "Teraz môžeš vymeniť cvik v pozícii plánu bez jeho opätovného zostavenia.",
+      "cs": "Teď můžeš vyměnit cvik v pozici plánu bez jeho opětovného sestavení."
+    }
+  },
+  {
+    "id": "2026-w49-2",
+    "week": "2026-W49",
+    "weekStart": "2026-11-30",
+    "date": "2026-12-01",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "The mobile drawer can now be closed by dragging it down.",
+      "sk": "Mobilnú zásuvku teraz môžeš zavrieť potiahnutím nadol.",
+      "cs": "Mobilní zásuvku teď můžeš zavřít tažením dolů."
+    }
+  },
+  {
+    "id": "2026-w48-4",
+    "week": "2026-W48",
+    "weekStart": "2026-11-23",
+    "date": "2026-11-24",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Progress undo now checks the change revision before reverting.",
+      "sk": "Vrátenie zmien pokroku teraz pred obnovením kontroluje revíziu zmeny.",
+      "cs": "Vrácení změn pokroku teď před obnovením kontroluje revizi změny."
+    }
+  },
+  {
+    "id": "2026-w48-5",
+    "week": "2026-W48",
+    "weekStart": "2026-11-23",
+    "date": "2026-11-24",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Modal and drawer scroll locking now stays consistent when overlays overlap.",
+      "sk": "Blokovanie posúvania pri modaloch a zásuvkách teraz zostáva konzistentné aj pri prekrývaní okien.",
+      "cs": "Blokování posouvání u modálů a zásuvek teď zůstává konzistentní i při překrytí oken."
+    }
+  },
+  {
+    "id": "2026-w48-1",
+    "week": "2026-W48",
+    "weekStart": "2026-11-23",
+    "date": "2026-11-23",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Plan adherence stats now exclude completions after the stats cutoff.",
+      "sk": "Štatistiky dodržiavania plánu teraz nezapočítavajú dokončenia po dátume uzávierky.",
+      "cs": "Statistiky dodržování plánu teď nezapočítávají dokončení po datu uzávěrky."
+    }
+  },
+  {
+    "id": "2026-w48-2",
+    "week": "2026-W48",
+    "weekStart": "2026-11-23",
+    "date": "2026-11-23",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Overlays now place keyboard focus on the panel when opened.",
+      "sk": "Prekryvné okná teraz po otvorení presunú fokus klávesnice na panel.",
+      "cs": "Překryvná okna teď po otevření přesunou fokus klávesnice na panel."
+    }
+  },
+  {
+    "id": "2026-w48-3",
+    "week": "2026-W48",
+    "weekStart": "2026-11-23",
+    "date": "2026-11-23",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Library completion now uses the same completion definition as progress milestones.",
+      "sk": "Dokončenie knižnice teraz používa rovnakú definíciu dokončenia ako míľniky pokroku.",
+      "cs": "Dokončení knihovny teď používá stejnou definici dokončení jako milníky pokroku."
+    }
+  },
+  {
     "id": "2026-w47-8",
     "week": "2026-W47",
     "weekStart": "2026-11-16",
