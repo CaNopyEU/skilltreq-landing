@@ -84,3 +84,35 @@ Rovnaké triedy ako v appke (`.btn-primary`, `.btn-secondary`) — skopírovať 
 /* Secondary — flat outlined */
 .btn-secondary { background: var(--bg-surface); border: 1px solid var(--border); ... }
 ```
+
+### AI-slop anti-patterns
+
+These patterns make a page read as AI-generated. One alone is fine; the pile-up is what gives it away. Check this list before adding any of them, and prefer the "Use instead" column.
+
+#### Visual
+
+| Don't                                                 | Use instead                                                                                 |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| One highlighted word in a headline (gradient, italic) | One color for the whole headline; let the product visual below carry the emphasis           |
+| Blurry glow or radial gradient behind the hero        | Plain page background; frame a demo with a 1px border or a real app frame                   |
+| Floating badges or pills around a visual              | Nothing; if a legend is needed, a static row under the visual                               |
+| Pills or eyebrow labels above a heading               | Plain text in the meta line (type, date)                                                    |
+| Everything in a card                                  | Cards only for self-contained, clickable items; sections and lists use spacing and dividers |
+| Rows of three icon cards                              | Screenshot and text rows; an icon only when it says something the text doesn't              |
+| Arrow on every button                                 | Arrow only on the primary CTA into the app; none on `mailto:` or secondary actions          |
+| Pulsing dots, CTAs that pulse forever                 | Static; animate only to signal state (e.g. an in-progress node in the skill tree demo)      |
+| Sections fading in on scroll                          | Content visible on load; at most a one-off entrance in the hero                             |
+| Sparkle icons, dithering, colored left borders        | Don't use                                                                                   |
+| Numbered sections (01 / 02 / 03), dots between words  | Don't use; numbers only for real sequential steps                                           |
+| Cream backgrounds, Instrument Serif                   | Neutral tokens above and Geist                                                              |
+
+#### Copy
+
+| Don't                                                 | Use instead                                                           |
+| ----------------------------------------------------- | --------------------------------------------------------------------- |
+| "Real" ("real progress", "real data", "real coaches") | The concrete thing: what gets logged, what the user sees              |
+| "X, not Y" contrasts ("track, not grind")             | Say what it is; drop the strawman                                     |
+| "Quiet" / "quietly"                                   | Don't use                                                             |
+| Two-word sentences for drama                          | Full sentences                                                        |
+| Made-up or hand-typed stats                           | Numbers from live data or computed at build time; otherwise no number |
+| Em-dashes in UI copy                                  | Comma or period                                                       |

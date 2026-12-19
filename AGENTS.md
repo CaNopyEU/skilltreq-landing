@@ -111,6 +111,7 @@ All pages must exist in all three locales (`/en/`, `/sk/`, `/cs/`). Root paths (
 - **No JavaScript by default** — Astro islands only where truly needed (theme toggle, language switcher, interactive demos)
 - **Keep it fast** — target Lighthouse 100/100/100/100
 - **Legal pages = markdown** — non-technical editors should be able to update them
+- **No AI-slop patterns** — check [`docs/design-system.md` → AI-slop anti-patterns](docs/design-system.md#ai-slop-anti-patterns) before adding glows, badges, cards, pills, scroll fades or "real"/"not X" copy
 
 ---
 
@@ -129,7 +130,7 @@ Repo-local skills in `.claude/skills/`:
 Product and content detail lives under `docs/` (moved out of this file to keep it a map, not a manual):
 
 - [`docs/product.md`](docs/product.md) — product philosophy, brand voice, anti-patterns, target audience segments
-- [`docs/design-system.md`](docs/design-system.md) — design tokens (colors, typography, buttons); source of truth is the main app's `DESIGN_SYSTEM.md`
+- [`docs/design-system.md`](docs/design-system.md) — design tokens (colors, typography, buttons) and AI-slop anti-patterns (visual + copy); token source of truth is the main app's `DESIGN_SYSTEM.md`
 - [`docs/page-structure.md`](docs/page-structure.md) — landing page section-by-section breakdown, plus the (post-Beta) pricing tier table
 - [`docs/content-guidelines.md`](docs/content-guidelines.md) — required content checklist for the Privacy Policy and Terms of Service pages
 - [`docs/seo-i18n.md`](docs/seo-i18n.md) — SEO meta/structured-data checklist and i18n routing/content conventions
