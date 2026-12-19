@@ -1,7 +1,8 @@
 ---
 author: SkillTreq Team
 date: '2026-11-16'
-description: Tréningové relácie teraz ponúkajú prehľadnejšiu navigáciu, bezpečnejšie zaznamenávanie sérií,
+description:
+  Tréningové relácie teraz ponúkajú prehľadnejšiu navigáciu, bezpečnejšie zaznamenávanie sérií,
   lepšie pokyny na prípravu a konzistentnejšie ovládanie v celej aplikácii.
 has_value_for_reader: true
 locale: sk

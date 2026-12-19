@@ -40,7 +40,7 @@ Niekoľko opráv dát zvyšuje spoľahlivosť knižníc skillov. Kritériá zvl�
 
 ## Prečo sme tieto zmeny urobili
 
-Dokončený plán by mal odpovedať na praktickú otázku: *čo sa zmenilo, keď som sa podľa neho riadil?* Predtým bola táto odpoveď rozdelená medzi rôzne časti aplikácie. Pridali sme sústredený súhrn, aby si si mohol skontrolovať výsledok bez toho, aby si ho musel zostavovať z jednotlivých tréningov.
+Dokončený plán by mal odpovedať na praktickú otázku: _čo sa zmenilo, keď som sa podľa neho riadil?_ Predtým bola táto odpoveď rozdelená medzi rôzne časti aplikácie. Pridali sme sústredený súhrn, aby si si mohol skontrolovať výsledok bez toho, aby si ho musel zostavovať z jednotlivých tréningov.
 
 Časová os vychádza z rovnakého princípu. Tréningový pokrok nie je iba konečné meranie. Keď sa snažíš pochopiť, či plán zodpovedal tvojej aktuálnej kapacite, dôležité je aj poradie a načasovanie zmien. Zaznamenávanie posunov medzi krokmi ti pri tomto hodnotení poskytne užitočnejší kontext.
 

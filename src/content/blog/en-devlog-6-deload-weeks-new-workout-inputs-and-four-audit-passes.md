@@ -12,11 +12,11 @@ no_hype_language: true
 readingTime: 4 min
 slug: devlog-6-deload-weeks-new-workout-inputs-and-four-audit-passes
 tags:
-- devlog
-- deload
-- training-plans
-- workout-ui
-- audit
+  - devlog
+  - deload
+  - training-plans
+  - workout-ui
+  - audit
 title: 'Devlog #6: Deload Weeks, New Workout Inputs, and Four Audit Passes'
 type: devlog
 ---
