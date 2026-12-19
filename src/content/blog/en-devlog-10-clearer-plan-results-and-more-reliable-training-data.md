@@ -41,7 +41,7 @@ Several data corrections improve the reliability of skill libraries. Mastery cri
 
 ## Why we made these changes
 
-A finished plan should answer a practical question: *what changed while I followed it?* Previously, that answer was spread across different parts of the app. We added a focused summary so you can review the outcome without reconstructing it from individual sessions.
+A finished plan should answer a practical question: _what changed while I followed it?_ Previously, that answer was spread across different parts of the app. We added a focused summary so you can review the outcome without reconstructing it from individual sessions.
 
 The timeline follows the same principle. Training progress is not only a final measurement. The order and timing of changes matter when you are trying to understand whether a plan was well matched to your current capacity. Recording step advances gives you more useful context for that review.
 

@@ -119,9 +119,7 @@ for (const key of translationKeys) {
         class="hero-enter-lcp text-4xl font-bold tracking-tight text-primary sm:text-5xl lg:text-6xl"
         style="--delay: 0ms"
       >
-        {t('hero.headline.pre')}<span class="text-gradient">{t('hero.headline.accent')}</span>{
-          t('hero.headline.post')
-        }
+        {t('hero.headline')}
       </h1>
       <p class="hero-enter mt-6 text-lg text-secondary sm:text-xl" style="--delay: 120ms">
         {t('hero.subtitle')}
@@ -135,35 +133,6 @@ for (const key of translationKeys) {
 
     <!-- Desktop: full tree with goal picker -->
     <div class="hero-enter relative hidden md:block mx-auto mt-8 max-w-4xl" style="--delay: 300ms">
-      <div class="demo-glow"></div>
-
-      <!-- Floating badges -->
-      <div class="demo-badge" style="top: -0.75rem; left: -2rem; --delay: 500ms; --float-delay: 0s">
-        <span class="demo-badge-dot" style="background: var(--status-mastered)"></span>
-        {t('demo.status.mastered')}
-      </div>
-      <div
-        class="demo-badge"
-        style="top: 1.5rem; right: -2.5rem; --delay: 600ms; --float-delay: 1s"
-      >
-        <span class="demo-badge-dot" style="background: var(--status-in-progress)"></span>
-        {t('demo.status.in_progress')}
-      </div>
-      <div
-        class="demo-badge"
-        style="bottom: 2rem; left: -2.75rem; --delay: 700ms; --float-delay: 0.5s"
-      >
-        <span class="demo-badge-dot" style="background: var(--status-completed)"></span>
-        {t('demo.status.completed')}
-      </div>
-      <div
-        class="demo-badge"
-        style="bottom: -0.5rem; right: -1.5rem; --delay: 800ms; --float-delay: 1.5s"
-      >
-        <span class="demo-badge-dot" style="background: var(--status-locked)"></span>
-        {t('demo.status.locked')}
-      </div>
-
       <div class="hero-demo-skeleton relative z-[1]">
         <HeroDemo
           client:only="vue"
@@ -176,7 +145,6 @@ for (const key of translationKeys) {
 
     <!-- Mobile: compact tree with goal picker -->
     <div class="hero-enter relative md:hidden mx-auto mt-8 max-w-sm" style="--delay: 300ms">
-      <div class="demo-glow"></div>
       <div class="hero-demo-skeleton hero-demo-skeleton--mobile relative z-[1]">
         <HeroDemo
           client:only="vue"

@@ -40,7 +40,7 @@ Několik oprav dat zvyšuje spolehlivost knihoven skills. Kritéria mastery jsou
 
 ## Proč jsme tyto změny udělali
 
-Dokončený plán by měl odpovědět na praktickou otázku: *co se změnilo, když jsem se podle něj řídil?* Dříve byla tato odpověď rozdělená mezi různé části aplikace. Přidali jsme proto souhrn zaměřený na výsledek, který si můžeš projít bez toho, abys ho musel skládat z jednotlivých tréninků.
+Dokončený plán by měl odpovědět na praktickou otázku: _co se změnilo, když jsem se podle něj řídil?_ Dříve byla tato odpověď rozdělená mezi různé části aplikace. Přidali jsme proto souhrn zaměřený na výsledek, který si můžeš projít bez toho, abys ho musel skládat z jednotlivých tréninků.
 
 Stejným principem se řídí i časová osa. Tréninkový pokrok není jen konečné měření. Když se snažíš pochopit, jestli plán odpovídal tvé aktuální kapacitě, záleží také na pořadí a načasování změn. Zaznamenávání posunů mezi kroky ti pro toto vyhodnocení poskytne užitečnější kontext.
 

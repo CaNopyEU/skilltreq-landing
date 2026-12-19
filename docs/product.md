@@ -11,7 +11,7 @@ Skilltreq is built as **"an app that acts like a good coach"** — it shows real
 | YES                             | NO                                  |
 | ------------------------------- | ----------------------------------- |
 | Honest, data-driven, calm       | Hype, fake urgency, "limited time!" |
-| "Track real progress"           | "Unlock your potential!"            |
+| "See what to train next"        | "Unlock your potential!"            |
 | "Quality data when you need it" | "Don't break your streak!"          |
 | Informational, coach-like tone  | Motivational/salesy copy            |
 | Show what the app does, plainly | Overpromise or exaggerate           |
@@ -24,12 +24,13 @@ Skilltreq is built as **"an app that acts like a good coach"** — it shows real
 - Countdown timers, scarcity tactics
 - "Join 10,000+ athletes!" (unless verified)
 - Stock photos of generic athletes
+- AI-slop tells in visuals and copy: see [`design-system.md` → AI-slop anti-patterns](design-system.md#ai-slop-anti-patterns)
 
 ### Good examples
 
 - "See your skills as a dependency tree. Know exactly what to train next."
 - "Log workouts, track personal records, follow structured plans."
-- "Free during Beta. No credit card, no trial — just start."
+- "Free during Beta. No credit card needed."
 
 ---
 
