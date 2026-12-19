@@ -12,9 +12,6 @@ export default {
 
   // Hero
   'hero.headline': 'Your skills as a dependency tree.',
-  'hero.headline.pre': 'Your skills as a ',
-  'hero.headline.accent': 'dependency tree',
-  'hero.headline.post': '.',
   'hero.subtitle':
     'Track your skills as a dependency tree. Structured plans, workout logging, and real data — not gamification.',
   'hero.cta': 'Try free',

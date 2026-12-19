@@ -12,9 +12,6 @@ export default {
 
   // Hero
   'hero.headline': 'Tvoje dovednosti jako strom závislostí.',
-  'hero.headline.pre': 'Tvoje dovednosti jako ',
-  'hero.headline.accent': 'strom závislostí',
-  'hero.headline.post': '.',
   'hero.subtitle':
     'Sleduj své dovednosti jako strom závislostí. Strukturované plány, logování tréninků a reálná data — bez gamifikace.',
   'hero.cta': 'Začni zdarma',

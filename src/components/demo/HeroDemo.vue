@@ -254,7 +254,6 @@ onUnmounted(() => {
       <a
         :href="ctaUrl"
         class="hero-demo__btn"
-        :class="{ 'hero-demo__btn--active': selectedGoal }"
         data-umami-event="cta-goal-start"
         :data-umami-event-goal="selectedGoal?.slug ?? 'none'"
       >
@@ -500,20 +499,6 @@ onUnmounted(() => {
 
 .hero-demo__btn:active {
   transform: translateY(0);
-}
-
-.hero-demo__btn--active {
-  animation: cta-glow-pulse 2s ease-in-out infinite;
-}
-
-@keyframes cta-glow-pulse {
-  0%,
-  100% {
-    box-shadow: 0 4px 16px var(--accent-glow);
-  }
-  50% {
-    box-shadow: 0 4px 32px color-mix(in srgb, var(--accent) 50%, transparent);
-  }
 }
 
 /* ── CTA text crossfade ── */

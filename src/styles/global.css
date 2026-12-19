@@ -292,19 +292,6 @@
   border-bottom: 1px solid var(--border);
 }
 
-/* ─── Gradient text ─── */
-
-.text-gradient {
-  background: linear-gradient(
-    135deg,
-    var(--accent),
-    color-mix(in srgb, var(--accent) 60%, #ec4899)
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
 /* ─── Keyframes ─── */
 
 @keyframes shimmer {
@@ -375,80 +362,6 @@
   transform: translateY(0);
 }
 
-/* ─── Hero demo glow ─── */
-
-.demo-glow {
-  position: absolute;
-  inset: -40%;
-  background: radial-gradient(
-    ellipse at 50% 50%,
-    color-mix(in srgb, var(--accent) 18%, transparent) 0%,
-    color-mix(in srgb, var(--accent) 6%, transparent) 40%,
-    transparent 70%
-  );
-  pointer-events: none;
-  z-index: 0;
-}
-
-.dark .demo-glow {
-  background: radial-gradient(
-    ellipse at 50% 50%,
-    color-mix(in srgb, var(--accent) 35%, transparent) 0%,
-    color-mix(in srgb, var(--accent) 12%, transparent) 40%,
-    transparent 70%
-  );
-}
-
-/* ─── Floating badges ─── */
-
-@keyframes float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-0.5rem);
-  }
-}
-
-.demo-badge {
-  position: absolute;
-  z-index: 10;
-  display: flex;
-  align-items: center;
-  gap: 0.375rem;
-  padding: 0.375rem 0.75rem;
-  border-radius: 9999px;
-  border: 1px solid var(--border);
-  background: var(--bg-surface);
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  white-space: nowrap;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-  animation: float 4s ease-in-out infinite;
-  animation-delay: var(--float-delay, 0s);
-  opacity: 0;
-}
-
-.dark .demo-badge {
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
-}
-
-.hero-enter .demo-badge {
-  animation:
-    fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards,
-    float 4s ease-in-out infinite;
-  animation-delay: var(--delay, 600ms), var(--float-delay, 0s);
-}
-
-.demo-badge-dot {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 9999px;
-  flex-shrink: 0;
-}
-
 /* ─── Hero demo skeleton (prevents CLS before Vue hydrates) ─── */
 
 .hero-demo-skeleton {
@@ -476,11 +389,6 @@
     transform: none !important;
     animation: none !important;
     transition: none !important;
-  }
-
-  .demo-badge {
-    opacity: 1 !important;
-    animation: none !important;
   }
 
   html {
