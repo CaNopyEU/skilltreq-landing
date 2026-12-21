@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-w52-1",
+    "week": "2026-W52",
+    "weekStart": "2026-12-21",
+    "date": "2026-12-21",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "A single plan can now cover multiple groups.",
+      "sk": "Jeden plán teraz môže pokrývať viacero skupín.",
+      "cs": "Jeden plán nyní může pokrývat více skupin."
+    }
+  },
+  {
+    "id": "2026-w52-2",
+    "week": "2026-W52",
+    "weekStart": "2026-12-21",
+    "date": "2026-12-21",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Movement phases now show footprint zones with a fading pressure trace.",
+      "sk": "Fázy pohybu teraz zobrazujú zóny stôp s postupne miznúcou stopou tlaku.",
+      "cs": "Fáze pohybu nyní zobrazují zóny došlapu s postupně mizící stopou tlaku."
+    }
+  },
+  {
+    "id": "2026-w51-2",
+    "week": "2026-W51",
+    "weekStart": "2026-12-14",
+    "date": "2026-12-20",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Beginner ice-skating and inline-skating libraries are now available.",
+      "sk": "K dispozícii sú nové knižnice pre začiatočníkov v korčuľovaní na ľade aj na inline korčuliach.",
+      "cs": "Nově jsou k dispozici začátečnické knihovny bruslení na ledě a inline bruslení."
+    }
+  },
+  {
+    "id": "2026-w51-3",
+    "week": "2026-W51",
+    "weekStart": "2026-12-14",
+    "date": "2026-12-20",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "A beginner snowboard library now includes dryland drills.",
+      "sk": "Knižnica snowboardingu pre začiatočníkov teraz obsahuje cvičenia na suchu.",
+      "cs": "Knihovna snowboardingu pro začátečníky nyní obsahuje cvičení na suchu."
+    }
+  },
+  {
+    "id": "2026-w51-4",
+    "week": "2026-W51",
+    "weekStart": "2026-12-14",
+    "date": "2026-12-20",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Quick warm-up and cooldown routines are now available from the + menu.",
+      "sk": "Rýchle rozcvičky a uvoľnenia sú teraz dostupné cez menu +.",
+      "cs": "Rychlé rozcvičky a zklidnění jsou nyní dostupné z nabídky +."
+    }
+  },
+  {
+    "id": "2026-w51-5",
+    "week": "2026-W51",
+    "weekStart": "2026-12-14",
+    "date": "2026-12-20",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Libraries with untagged gear now fail validation checks instead of being flagged for review.",
+      "sk": "Knižnice s neoznačeným vybavením teraz neprejdú kontrolou namiesto označenia na posúdenie.",
+      "cs": "Knihovny s neoznačeným vybavením nyní neprojdou kontrolou místo označení k posouzení."
+    }
+  },
+  {
+    "id": "2026-w51-1",
+    "week": "2026-W51",
+    "weekStart": "2026-12-14",
+    "date": "2026-12-17",
+    "tags": [
+      "features"
+    ],
+    "text": {
+      "en": "Logged workouts now support editing of exercises, progression, or order.",
+      "sk": "Pri zaznamenaných tréningoch teraz môžeš upravovať cviky, progresiu aj poradie.",
+      "cs": "U zaznamenaných tréninků teď můžeš upravovat cviky, progresi i pořadí."
+    }
+  },
+  {
     "id": "2026-w50-1",
     "week": "2026-W50",
     "weekStart": "2026-12-07",
